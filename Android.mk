@@ -23,6 +23,7 @@
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),p5100)
+include device/samsung/p5100/kernel.mk
 
 include $(call all-makefiles-under,$(LOCAL_PATH))
 
